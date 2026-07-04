@@ -1,0 +1,42 @@
+# Dependencias
+node_modules/
+**/node_modules/
+
+# Variaveis de ambiente / segredos
+.env
+**/.env
+*.env
+!*.env.example
+
+# Banco de dados SQLite (gerado em runtime)
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Expo / React Native
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
